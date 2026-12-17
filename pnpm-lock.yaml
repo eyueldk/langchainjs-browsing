@@ -10,7 +10,7 @@ importers:
     dependencies:
       langchain:
         specifier: 1.4.0
-        version: 1.4.0(@langchain/core@1.1.45(ws@8.20.0))(ws@8.20.0)
+        version: 1.4.0(@langchain/core@1.1.45(ws@8.23.3))(ws@8.23.3)
       puppeteer:
         specifier: 24.43.0
         version: 24.43.0(typescript@5.9.3)
@@ -23,7 +23,7 @@ importers:
     devDependencies:
       '@langchain/google-genai':
         specifier: ^2.1.30
-        version: 2.1.30(@langchain/core@1.1.45(ws@8.20.0))
+        version: 2.1.30(@langchain/core@1.1.45(ws@8.23.3))
       prettier:
         specifier: ^3.8.3
         version: 3.8.3
@@ -848,6 +848,7 @@ packages:
   dts-resolver@2.1.3:
     resolution: {integrity: sha512-bihc7jPC90VrosXNzK0LTE2cuLP6jr0Ro8jk+kMugHReJVLIpHz/xadeq3MhuwyO4TD4OA3L1Q8pBBFRc08Tsw==}
     engines: {node: '>=20.19.0'}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -1458,8 +1459,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.20.0:
-    resolution: {integrity: sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA==}
+  ws@8.23.3:
+    resolution: {integrity: sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1632,7 +1633,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@langchain/core@1.1.45(ws@8.20.0)':
+  '@langchain/core@1.1.45(ws@8.23.3)':
     dependencies:
       '@cfworker/json-schema': 4.1.1
       '@standard-schema/spec': 1.1.0
@@ -1640,7 +1641,7 @@ snapshots:
       camelcase: 6.3.0
       decamelize: 1.2.0
       js-tiktoken: 1.0.21
-      langsmith: 0.6.3(ws@8.20.0)
+      langsmith: 0.6.3(ws@8.23.3)
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.4.3
@@ -1651,19 +1652,19 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/google-genai@2.1.30(@langchain/core@1.1.45(ws@8.20.0))':
+  '@langchain/google-genai@2.1.30(@langchain/core@1.1.45(ws@8.23.3))':
     dependencies:
       '@google/generative-ai': 0.24.1
-      '@langchain/core': 1.1.45(ws@8.20.0)
+      '@langchain/core': 1.1.45(ws@8.23.3)
 
-  '@langchain/langgraph-checkpoint@1.0.2(@langchain/core@1.1.45(ws@8.20.0))':
+  '@langchain/langgraph-checkpoint@1.0.2(@langchain/core@1.1.45(ws@8.23.3))':
     dependencies:
-      '@langchain/core': 1.1.45(ws@8.20.0)
+      '@langchain/core': 1.1.45(ws@8.23.3)
       uuid: 10.0.0
 
-  '@langchain/langgraph-sdk@1.9.1(ws@8.20.0)':
+  '@langchain/langgraph-sdk@1.9.1(ws@8.23.3)':
     dependencies:
-      '@langchain/core': 1.1.45(ws@8.20.0)
+      '@langchain/core': 1.1.45(ws@8.23.3)
       '@langchain/protocol': 0.0.15
       '@types/json-schema': 7.0.15
       p-queue: 9.2.0
@@ -1676,11 +1677,11 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/langgraph@1.3.0(@langchain/core@1.1.45(ws@8.20.0))(ws@8.20.0)(zod@4.4.3)':
+  '@langchain/langgraph@1.3.0(@langchain/core@1.1.45(ws@8.23.3))(ws@8.23.3)(zod@4.4.3)':
     dependencies:
-      '@langchain/core': 1.1.45(ws@8.20.0)
-      '@langchain/langgraph-checkpoint': 1.0.2(@langchain/core@1.1.45(ws@8.20.0))
-      '@langchain/langgraph-sdk': 1.9.1(ws@8.20.0)
+      '@langchain/core': 1.1.45(ws@8.23.3)
+      '@langchain/langgraph-checkpoint': 1.0.2(@langchain/core@1.1.45(ws@8.23.3))
+      '@langchain/langgraph-sdk': 1.9.1(ws@8.23.3)
       '@langchain/protocol': 0.0.15
       '@standard-schema/spec': 1.1.0
       uuid: 10.0.0
@@ -2271,12 +2272,12 @@ snapshots:
 
   json-parse-even-better-errors@2.3.1: {}
 
-  langchain@1.4.0(@langchain/core@1.1.45(ws@8.20.0))(ws@8.20.0):
+  langchain@1.4.0(@langchain/core@1.1.45(ws@8.23.3))(ws@8.23.3):
     dependencies:
-      '@langchain/core': 1.1.45(ws@8.20.0)
-      '@langchain/langgraph': 1.3.0(@langchain/core@1.1.45(ws@8.20.0))(ws@8.20.0)(zod@4.4.3)
-      '@langchain/langgraph-checkpoint': 1.0.2(@langchain/core@1.1.45(ws@8.20.0))
-      langsmith: 0.6.3(ws@8.20.0)
+      '@langchain/core': 1.1.45(ws@8.23.3)
+      '@langchain/langgraph': 1.3.0(@langchain/core@1.1.45(ws@8.23.3))(ws@8.23.3)(zod@4.4.3)
+      '@langchain/langgraph-checkpoint': 1.0.2(@langchain/core@1.1.45(ws@8.23.3))
+      langsmith: 0.6.3(ws@8.23.3)
       zod: 4.4.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -2290,11 +2291,11 @@ snapshots:
       - ws
       - zod-to-json-schema
 
-  langsmith@0.6.3(ws@8.20.0):
+  langsmith@0.6.3(ws@8.23.3):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
-      ws: 8.20.0
+      ws: 8.23.3
 
   lines-and-columns@1.2.4: {}
 
@@ -2421,7 +2422,7 @@ snapshots:
       devtools-protocol: 0.0.1608973
       typed-query-selector: 2.12.2
       webdriver-bidi-protocol: 0.4.1
-      ws: 8.20.0
+      ws: 8.23.3
     transitivePeerDependencies:
       - bare-abort-controller
       - bare-buffer
@@ -2799,7 +2800,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.20.0: {}
+  ws@8.23.3: {}
 
   y18n@5.0.8: {}
 
